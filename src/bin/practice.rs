@@ -1,4 +1,4 @@
-use std::{num::IntErrorKind, time::Instant};
+use std::time::Instant;
 
 const DAY: u8 = 0;
 

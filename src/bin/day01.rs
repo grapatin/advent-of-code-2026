@@ -1,6 +1,6 @@
 use std::cmp::Reverse;
 use std::collections::HashMap;
-use std::collections::btree_map::Values;
+
 use std::time::Instant;
 
 const DAY: u8 = 1;
